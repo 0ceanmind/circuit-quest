@@ -1,0 +1,8 @@
+node_modules
+dist
+.assets-src
+.impeccable
+.claude
+.vercel
+*.pdf
+.env*
